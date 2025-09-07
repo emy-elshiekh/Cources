@@ -1,0 +1,1380 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+
+    background-color:#F1F5F9 ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.parent{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns:auto 1fr  1fr;
+    grid-template-rows: repeat(7, auto);
+    column-gap: 20px;
+    row-gap: 20px;
+   
+}
+.elzero{
+    text-align: center;
+    padding: 18px;
+}
+
+    
+
+.hr1{
+   
+    border: 1px solid;
+    width: 65%;
+    position: absolute;
+    left: 28px;
+}
+aside ul li {
+    padding: 10px;
+    list-style: none;
+}
+aside ul a {
+    color: black;
+   text-decoration: none;
+}
+.side{
+    border: none;
+    background-color: transparent;
+}
+.side span{
+    padding: 10px;
+    letter-spacing: 1px;
+    
+   
+   
+    
+}
+
+aside{
+    
+    background-color: #FFFFFF;
+    box-shadow: 1px 1px 8px #8080805c;
+   z-index: 1;
+  grid-area: 1 / 1 / 8 / 2 ;
+  position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+nav {
+   width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    background-color: #FFFFFF;
+    padding: 5px;
+    grid-area: 1 / 1 / 2 / 4 ;
+
+   
+   
+  
+}
+nav input{
+    width: 10rem;
+    height: 80%;
+    border: 1px solid;
+    border-radius: 1em;
+    margin: 6px;
+    margin-left: 185px;
+    padding-left: 30px;
+    
+}
+nav img{
+    margin-right: 10px;
+    width: 50px;
+    height: 50px;
+    
+}
+.title{
+    font-weight: bold;
+    font-size: xx-large;
+    grid-area: 2 / 2 / 3 / 4;
+    margin: 15px;
+    padding: 10px;
+    position: relative;
+}
+.title::after{
+    content: "";
+    position: absolute;
+   top: 60px;
+    left: 28px;
+    width: 120px;
+    height: 3px;
+    background-image: linear-gradient(to right, black 10%, black 10%, black 30%, white 30%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section1{
+   grid-area: 3  /  2  /   4 /  3  ;
+    background-color: white;
+    border-radius: 1rem;
+    position: relative;
+   
+   
+}
+.section1 div img{
+    width: 50px;
+    border: 2px solid white;
+    border-radius: 50%
+
+}
+.section1 .div1 {
+    display: flex;
+        justify-content: end;
+        opacity: 40%;
+        margin: 15px 15px;
+        font-size: small;
+
+}
+.section1 .div2 p{
+    margin: 30px 20px;
+    font-size: medium;
+}
+.section1 .div2 span {
+    opacity: 50%;
+}
+
+.section1 .div3 {
+    position: relative;
+    height: 4rem;
+    cursor: pointer;
+    margin: 1rem 1rem;
+ 
+}
+.section1 #img1{
+
+    position: absolute;
+    left: 1rem;
+
+}
+.section1 #img2{
+    position: absolute;
+    left: 45px;
+}
+.section1 #img3{
+    position: absolute;
+    left: 70px;
+}
+.section1 #img4{
+    position: absolute;
+    left: 95px;
+}
+.section1  #img5{
+    position: absolute;
+    left: 120px;
+    
+}
+
+.section1 hr{
+    border: 1px solid #0000000a;
+    width: 90%;
+    position: absolute;
+    left: 20px;
+
+}
+.section1 .div4 {
+    display: flex;
+    justify-content: end;
+    margin: 25px 29px;
+}
+
+.section1 .div4 button{
+    border: 1px solid transparent;
+    border-radius: 7px;
+    width: 5rem;
+    height: 1.5rem;
+    font-size: x-small;
+    margin: 2px;
+}
+.section1 .div5{
+    position: relative;
+    display: flex
+;
+    justify-content: end;
+    color: #948e8e;
+    margin-right: 33px;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+
+}
+
+.section1 .div5::after{
+    content: "";
+    width: 45%;
+    height: 11px;
+    border-radius: 1rem;
+    position: absolute;
+    left: 1rem;
+    top: 7px;
+    background-image: linear-gradient(to right, #F44336 10%, #F44336 10%, #F44336 50%, #EEEEEE 50%);
+}
+
+
+.section1 .div3 #img1:hover{
+    z-index: 1;
+}
+.section1 .div3 #img2:hover{
+    z-index: 1;
+}
+.section1 .div3 #img3:hover{
+    z-index: 1;
+}
+.section1 .div3 #img4:hover{
+    z-index: 1;
+}
+.section1 .div3 #img5:hover{
+    z-index: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section2{
+    grid-area: 3  /  3  /   4 /  4 ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section2 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section2 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section2 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section2 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section2 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section2 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section2 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section2 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section2 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section2 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section2 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section2 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section2 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 70%, #EEEEEE 70%);
+ }
+ 
+ 
+ .section2 #img1:hover{
+     z-index: 1;
+ }
+ .section2 #img2:hover{
+     z-index: 1;
+ }
+ .section2 #img3:hover{
+     z-index: 1;
+ }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+.section3{
+    grid-area: 4 /  2  /   5 /  3  ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section3 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section3 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section3 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section3 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section3 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section3 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section3 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section3 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section3 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section3 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section3 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section3 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section3 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #0075FF 10%, #0075FF 10%, #0075FF 100%);
+ }
+ 
+ 
+ .section3 #img1:hover{
+     z-index: 1;
+ }
+ .section3 #img2:hover{
+     z-index: 1;
+ }
+ .section3 #img3:hover{
+     z-index: 1;
+ }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+.section4{
+    grid-area:  4 /  3 /   5 /  4  ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section4 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section4 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section4 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section4 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section4 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section4 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section4 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section4 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ .section4 #img4{
+     position: absolute;
+     left: 95px;
+ }
+ .section4#img5{
+     position: absolute;
+     left: 95px;
+ }
+ 
+ .section4 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section4 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section4 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section4 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section4 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 50%, #EEEEEE 50%);
+ }
+ 
+ 
+ .section4 #img1:hover{
+     z-index: 1;
+ }
+ .section4 #img2:hover{
+     z-index: 1;
+ }
+ .section4 #img3:hover{
+     z-index: 1;
+ }
+ .section4 #img4:hover{
+     z-index: 1;
+ }
+ 
+ .section4 #img5:hover{
+     z-index: 1;
+ }
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+.section5{
+    grid-area: 5 /  2 /   6 /  3  ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section5 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section5 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section5 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section5 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section5 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section5 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section5 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section5 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section5 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section5 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section5 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section5 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section5 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 70%, #EEEEEE 70%);
+ }
+ 
+ 
+ .section5 #img1:hover{
+     z-index: 1;
+ }
+ .section5 #img2:hover{
+     z-index: 1;
+ }
+ .section5 #img3:hover{
+     z-index: 1;
+ }
+ 
+
+
+
+
+
+
+ 
+.section6{
+    grid-area:  5 /  3 /   6 /  4 ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section6 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section6 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section6 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section6 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section6 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section6 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section6 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section6 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section6 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section6 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section6 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section6 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section6 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #F44336 10%, #F44336 10%, #F44336 40%, #EEEEEE 40%);
+ }
+ 
+ 
+ .section6 #img1:hover{
+     z-index: 1;
+ }
+ .section6 #img2:hover{
+     z-index: 1;
+ }
+ .section6 #img3:hover{
+     z-index: 1;
+ }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+.section7{
+    grid-area: 6 / 2 /   7 /  3 ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section7 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section7 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section7 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section7 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section7 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section7 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section7 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section7 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ .section7 #img4{
+     position: absolute;
+     left: 95px;
+ }
+ .section7#img5{
+     position: absolute;
+     left: 95px;
+ }
+ 
+ .section7 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section7 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section7 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section7 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section7 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 50%, #EEEEEE 50%);
+ }
+ 
+ 
+ .section7 #img1:hover{
+     z-index: 1;
+ }
+ .section7 #img2:hover{
+     z-index: 1;
+ }
+ .section7 #img3:hover{
+     z-index: 1;
+ }
+ .section7 #img4:hover{
+     z-index: 1;
+ }
+ 
+ .section7 #img5:hover{
+     z-index: 1;
+ }
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+.section8{
+    grid-area: 6 / 3 /   7 /  4 ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section8 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section8 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section8 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section8 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section8 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section8 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section8 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section8 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section8 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section8 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section8 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section8 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section8 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 70%, #EEEEEE 70%);
+ }
+ 
+ 
+ .section8 #img1:hover{
+     z-index: 1;
+ }
+ .section8 #img2:hover{
+     z-index: 1;
+ }
+ .section8 #img3:hover{
+     z-index: 1;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+.section9{
+    grid-area: 7 / 2 /   8 /  3  ;
+     background-color: white;
+     border-radius: 1rem;
+     position: relative;
+    
+    
+ }
+ .section9 div img{
+     width: 50px;
+     border: 2px solid white;
+     border-radius: 50%
+ 
+ }
+ .section9 .div1 {
+     display: flex;
+         justify-content: end;
+         opacity: 40%;
+         margin: 15px 15px;
+         font-size: small;
+ 
+ }
+ .section9 .div2 p{
+     margin: 30px 20px;
+     font-size: medium;
+ }
+ .section9 .div2 span {
+     opacity: 50%;
+ }
+ 
+ .section9 .div3 {
+     position: relative;
+     height: 4rem;
+     cursor: pointer;
+     margin: 1rem 1rem;
+  
+ }
+ .section9 #img1{
+ 
+     position: absolute;
+     left: 1rem;
+ 
+ }
+ .section9 #img2{
+     position: absolute;
+     left: 45px;
+ }
+ .section9 #img3{
+     position: absolute;
+     left: 70px;
+ }
+ 
+ 
+ .section9 hr{
+     border: 1px solid #0000000a;
+     width: 90%;
+     position: absolute;
+     left: 20px;
+ 
+ }
+ .section9 .div4 {
+     display: flex;
+     justify-content: end;
+     margin: 25px 29px;
+ }
+ 
+ .section9 .div4 button{
+     border: 1px solid transparent;
+     border-radius: 7px;
+     width: 5rem;
+     height: 1.5rem;
+     font-size: x-small;
+     margin: 2px;
+ }
+ .section9 .div5{
+     position: relative;
+     display: flex
+ ;
+     justify-content: end;
+     color: #948e8e;
+     margin-right: 33px;
+     margin-top: 2rem;
+     margin-bottom: 1rem;
+ 
+ }
+ 
+ .section9 .div5::after{
+     content: "";
+     width: 45%;
+     height: 11px;
+     border-radius: 1rem;
+     position: absolute;
+     left: 1rem;
+     top: 7px;
+     background-image: linear-gradient(to right, #22C55E 10%, #22C55E 10%, #22C55E 90%, #EEEEEE 90%);
+ }
+ 
+ 
+ .section9 #img1:hover{
+     z-index: 1;
+ }
+ .section9 #img2:hover{
+     z-index: 1;
+ }
+ .section9 #img3:hover{
+     z-index: 1;
+ }
+
+
+
+

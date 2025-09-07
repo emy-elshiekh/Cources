@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+    <link rel="stylesheet" href="./style-setting.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="parent">
+      <aside>
+        <div class="elzero"><h2>Elzero</h2></div>
+        <hr class="hr1" />
+        <ul>
+          <li>
+            <a href="./index-dashboard.html">
+              <div class="side">
+                <i class="fa-solid fa-chart-bar"></i>
+                <span>Dashboard</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="./index-setting.html">
+              <div class="side">
+                <i class="fa-solid fa-gear fa-fw"></i>
+                <span>Setting</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-profile.html">
+              <div class="side">
+                <i class="fa-regular fa-user fa-fw"></i><span>Profile</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-project.html">
+              <div class="side">
+                <i class="fa-solid fa-diagram-project fa-fw"></i
+                ><span>Projects</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-cources.html">
+              <div class="side">
+                <i class="fa-solid fa-graduation-cap fa-fw"></i
+                ><span>Cources</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-friends.html">
+              <div class="side">
+                <i class="fa-regular fa-circle-user fa-fw"></i
+                ><span>Friends</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-files.html">
+              <div class="side">
+                <i class="fa-regular fa-file fa-fw"></i><span>Files</span>
+              </div></a
+            >
+          </li>
+          <li>
+            <a href="./index-plans.html">
+              <div class="side">
+                <i class="fa-regular fa-credit-card fa-fw"></i
+                ><span>Plans</span>
+              </div></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <nav>
+        <div>
+          <input type="search" name="search" placeholder=" Type A Keyword" />
+        </div>
+        <div>
+          <img src="./images/notificaton.png" />
+          <img src="./images/avatar.png" />
+        </div>
+      </nav>
+      <header class="title">Settings</header>
+
+      <section class="section1">
+        <div class="div1">
+          <p>
+            Site Control <br />
+            <span>Control The Website If There Is Maintenance</span>
+          </p>
+        </div>
+        <div class="div2">
+          <p>
+            Website Control <br />
+            <span>Open/Close Website And Type The Reason</span>
+          </p>
+
+          <div id="div2-1">
+            <input type="checkbox" name="checkbox" id="checkbox" />
+
+            <label class="label" for="checkbox"
+              ><i class="fa-duotone fa-solid fa-circle-check"></i
+            ></label>
+          </div>
+        </div>
+        <div class="div3">
+          <textarea placeholder="Close Message Contact"></textarea>
+        </div>
+      </section>
+      <section class="section2">
+        <div class="div1">
+          <p>
+            General Info <br />
+            <span>General Information About Your Account</span>
+          </p>
+        </div>
+        <div class="div2">
+          <label for="first-name">First Name</label>
+          <br />
+          <input
+            type="text"
+            name="text"
+            id="first-name"
+            placeholder="First Name"
+          />
+          <br />
+          <label for="last-name">Last Name</label>
+          <br />
+          <input
+            type="text"
+            name="text"
+            id="last-name"
+            placeholder="Last Name"
+          />
+          <br />
+          <label for="email">Email</label>
+          <br />
+          <input
+            type="text"
+            name="email"
+            id="email"
+            placeholder="o@nn.sa"
+            readonly
+          />
+          <br />
+          <button><a href="">Change</a></button>
+        </div>
+      </section>
+
+      <section class="section3">
+        <div class="div1">
+          <p>
+            Security Info
+            <br />
+            <span> Security Information About Your Account</span>
+          </p>
+        </div>
+        <div class="div2">
+          <p>
+            Password <br />
+            <span>Last Change On 25/10/2021</span>
+          </p>
+          <button><a href="">Change</a></button>
+        </div>
+        <hr />
+        <div class="div3">
+          <p>
+            Two-Factor Authentication <br /><span
+              >Two-Factor Authentication</span
+            >
+          </p>
+          <div class="div3-1">
+            <input type="checkbox" name="checkbox1" id="checkbox1" />
+            <label for="checkbox1" class="label1"
+              ><i class="fa-duotone fa-solid fa-circle-check"></i
+            ></label>
+          </div>
+        </div>
+        <hr />
+        <div class="div4">
+          <p>Devices <br /><span>Check The Login Devices List</span></p>
+          <button><a href="">Devices</a></button>
+        </div>
+      </section>
+
+      <section class="section4">
+        <div class="div1">
+          <p>Social Info <br /><span>Social Media Information</span></p>
+        </div>
+        <div class="div2">
+          <div class="div2-1">
+            <label for="text1"> <i class="fa-brands fa-twitter"></i></label>
+            <hr />
+            <input
+              type="text"
+              name="text1"
+              placeholder="Twitter Username"
+              id="text1"
+            />
+          </div>
+          <div class="div2-2">
+            <label for="text2"><i class="fa-brands fa-facebook-f"></i></label>
+            <hr />
+            <input
+              type="text"
+              name="text2"
+              placeholder="Facebook Username"
+              id="text2"
+            />
+          </div>
+          <div class="div2-3">
+            <label for="text3"><i class="fa-brands fa-linkedin"></i></label>
+            <hr />
+            <input
+              type="text"
+              name="text3"
+              placeholder="Linkedin Username"
+              id="text3"
+            />
+          </div>
+          <div class="div2-4">
+            <label for="text4"><i class="fa-brands fa-youtube"></i></label>
+            <hr />
+            <input
+              type="text"
+              name="text"
+              placeholder="Youtube Username"
+              id="text4"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section5">
+        <div class="div1">
+          <p>Widgets Control <br /><span>Show/Hide Widgets</span></p>
+        </div>
+
+        <div class="div2">
+          <form>
+            <label>
+              <input type="checkbox" checked />
+              Quick Draft
+            </label>
+            <br />
+            <label>
+              <input type="checkbox" checked />
+              Yearly Targets
+            </label>
+            <br />
+            <label>
+              <input type="checkbox" checked />
+              Tickets Statistics
+            </label>
+            <br />
+            <label>
+              <input type="checkbox" checked />
+              Latest News
+            </label>
+            <br />
+            <label>
+              <input type="checkbox" />
+              Latest Tasks
+            </label>
+            <br />
+            <label>
+              <input type="checkbox" checked />
+              Top Search Items
+            </label>
+          </form>
+        </div>
+      </section>
+
+      <section class="section6">
+        <div class="div1">
+          <p>
+            Backup Manager <br /><span>Control Backup Time And Location</span>
+          </p>
+        </div>
+
+        <div class="div2">
+          <form>
+            <input type="radio" checked name="radio" id="radio1" />
+            <label for="radio1"> Daily </label>
+            <br />
+            <input type="radio" name="radio" id="radio2" />
+            <label for="radio2"> Weekly </label>
+            <br />
+            <input type="radio" name="radio" id="radio3" />
+            <label for="radio3"> Monthly </label>
+          </form>
+        </div>
+
+        <hr />
+        <div class="div3">
+          <form>
+            <input type="radio" name="radio-1" id="radio-1" />
+            <label for="radio-1">
+              <i class="fa-solid fa-server d-block mb-10"></i><br />Megaman
+            </label>
+            <input type="radio" name="radio-1" id="radio-2" checked/>
+            <label for="radio-2">
+              <i class="fa-solid fa-server d-block mb-10"></i><br />Zero
+            </label>
+            <input type="radio" name="radio-1" id="radio-3" />
+            <label for="radio-3">
+              <i class="fa-solid fa-server d-block mb-10"></i><br />Sigma
+            </label>
+          </form>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
